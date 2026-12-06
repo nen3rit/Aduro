@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="/css/style.css">
 </head>
 <body class="text-[#061500]">
-    <nav class="relative flex flex-row w-full items-center bg-white border border-zinc-200 justify-between align-middle py-4 sm:px-6 lg:px-8">
+    <nav class="fixed top-0 left-0 z-50 flex flex-row w-full items-center bg-white border border-zinc-200 justify-between align-middle py-4 sm:px-6 lg:px-8">
         <!-- logo -->
         <div class="font-heading shrink-0 mx-4 flex flex-row items-center">
             <img src="#" alt="aduro-logo">
@@ -53,7 +53,7 @@
             <i id="hamburger-icon" class="fa-solid fa-bars"></i>
         </button>
         <!-- Mobile/tablet menu -->
-        <div id="mobile-menu" class="mx-2 pointer-events-none absolute left-0 right-0 top-full z-40 flex flex-col justify-center gap-4 border border-zinc-200 bg-white py-2 opacity-0 shadow-transition-opacity duration-300 lg:hidden">
+        <div id="mobile-menu" class="mx-2 pointer-events-none absolute left-0 right-0 top-full z-40 flex flex-col justify-center gap-4 border border-zinc-200 bg-white py-2 opacity-0 shadow-lg transition-opacity duration-300 lg:hidden">
             <button
                 id="close-icon"
                 type="button"
@@ -105,7 +105,7 @@
         </div>
     </nav>
     <!-- MAIN BODY -->
-    <div class="bg-white border border-zinc-200 mx-8">
+    <div class="bg-white border border-zinc-200 mx-8 pt-14 rounded-2xl">
         <!-- header -->
         <div class="flex flex-col justify-center items-center w-full my-8">
             <h1 class="font-heading text-7xl w-[55%] text-center my-4">Making Property Management <i class="text-[#527A55]">Simple</i></h1>
@@ -124,7 +124,7 @@
                             stroke="#527A55"
                             stroke-width="1"
                             stroke-dasharray="4 4"
-                            class="button-dashes transition-colors duration-300 group-hover:stroke-[#476b49]"
+                            class="button-dashes transition-colors duration-300 group-hover:stroke-[#476b49]    "
                             />
                         </svg>
                     </a>
@@ -146,8 +146,122 @@
                         </svg>
                     </a>
             </div>
+            <div class="w-full">
+                <img src="/public/images/Line_art_real_estate_drawings_8d0bd305_2K.jpg" alt="">
+            </div>
         </div>
+        <!-- marque -->
+        <div class="logo-marquee overflow-hidden border-t border-t-zinc-200 py-4">
+            <div class="logo-track flex w-max items-center">
+                <!-- First group -->
+                <div class="flex shrink-0 items-center gap-12 px-6">
+                    <img class="h-14 w-36 shrink-0 object-contain grayscale opacity-50 transition duration-300 hover:grayscale-0 hover:opacity-100" src="/icons/businessday.png" alt="Company One">
+                    <img class="h-14 w-36 shrink-0 object-contain grayscale opacity-50 transition duration-300 hover:grayscale-0 hover:opacity-100" src="/icons/cropped-nairametrics-logo.webp" alt="Company Two">
+                    <img class="h-14 w-36 shrink-0 object-contain grayscale opacity-50 transition duration-300 hover:grayscale-0 hover:opacity-100" src="/icons/fbmn.png" alt="Company Three">
+                    <img class="h-14 w-36 shrink-0 object-contain grayscale opacity-50 transition duration-300 hover:grayscale-0 hover:opacity-100" src="/icons/landwey.png" alt="Company Four">
+                </div>
+                <!-- Duplicate group for the seamless loop -->
+                <div class="flex shrink-0 items-center gap-12 px-6" aria-hidden="true">
+                    <img class="h-14 w-36 shrink-0 object-contain grayscale opacity-50 transition duration-300 hover:grayscale-0 hover:opacity-100" src="/icons/niesv.png" alt="">
+                    <img class="h-14 w-36 shrink-0 object-contain grayscale opacity-50 transition duration-300 hover:grayscale-0 hover:opacity-100" src="/icons/punchnewspaper.png" alt="">
+                    <img class="h-14 w-36 shrink-0 object-contain grayscale opacity-50 transition duration-300 hover:grayscale-0 hover:opacity-100" src="/icons/redan.png" alt="">
+                    <img class="h-14 w-36 shrink-0 object-contain grayscale opacity-50 transition duration-300 hover:grayscale-0 hover:opacity-100" src="/icons/businessday.png" alt="">
+                </div>
+                <!-- another row -->
+                <div class="flex shrink-0 items-center gap-12 px-6">
+                    <img class="h-14 w-36 shrink-0 object-contain grayscale opacity-50 transition duration-300 hover:grayscale-0 hover:opacity-100" src="/icons/cropped-nairametrics-logo.webp" alt="Company Two">
+                    <img class="h-14 w-36 shrink-0 object-contain grayscale opacity-50 transition duration-300 hover:grayscale-0 hover:opacity-100" src="/icons/fbmn.png" alt="Company Three">
+                    <img class="h-14 w-36 shrink-0 object-contain grayscale opacity-50 transition duration-300 hover:grayscale-0 hover:opacity-100" src="/icons/landwey.png" alt="Company Four">
+                </div>
+            </div>
+        </div>   
+        <!--Marquee ends  -->
+        <!-- Services section -->
+        <div class="border-t border-t-zinc-200 py-10 w-full flex flex-col items-stretch justify-center">
+            <div class="text-center flex flex-col items-center mt-16">
+                <h2 class="font-heading text-4xl mt-4">Real estate solutions <i class="text-main">tailored to your needs.</i></h2>
+                <p class="font-general w-[70%] my-2">Our real estate services are built around three key areas: Property Management, Property Sales & Leasing, and Property Investment. This makes it easy to find the right solutions and support for every stage of your property journey.</p>
+            </div>
+            <div class="flex flex-row items-stretch gap-6 w-full px-12 mt-8 mb-14">
+                <!-- cards -->
+                <div class="group relative rounded-xl p-6 flex flex-1 flex-col transition-transform duration-400 hover:-rotate-2 bg-[#e9f9ce] hover:bg-[#daeac1]">
+                    <h2 class="text-xl font-heading text-main">Property management</h2>
+                    <p class="mt-2 text-sm font-general text-main">Whether you're dealing with difficult tenants, property maintenance issues, or the stress of managing your investment, you don't have to do it alone. Let Aduro make property ownership simpler.</p>
+                    <div class="mt-12 flex h-48 items-end justify-center">
+                        <img src="/public/images/4d0e3f9a-0731-4c5e-b7fb-31df4625a563_removalai_preview.png" alt="" class="object-contain">
+                    </div>
+                    <svg aria-hidden="true" class="pointer-events-none absolute inset-0 h-full w-full" >
+                    <rect
+                        x="1"
+                        y="1"
+                        width="calc(100% - 2px)"
+                        height="calc(100% - 2px)"
+                        rx="12"
+                        fill="none"
+                        stroke="#7fba56"
+                        stroke-width="1"
+                        stroke-dasharray="6 5"
+                        class="transition-colors duration-300 group-hover:stroke-[#659b3e]"
+                    />
+                    </svg>
+                </div>
+                <div class="group relative rounded-xl p-6 flex flex-1 flex-col transition-transform duration-300 hover:rotate-2 bg-[#eff8eb] hover:bg-[#e4ece0] items-stretch text-main">
+                    <h2 class="text-xl font-heading">Property Sales & Leasing</h2>
+                    <p class="mt-2 text-sm font-general">Whether you're looking to buy, sell, or rent, we provide the guidance and support you need to make confident property decisions. From finding the right property to securing the right tenant or buyer, we're here to help.</p>
+                    <div class="mt-12 flex h-48 items-end justify-center">
+                        <img src="/public/images/e3413680-42d1-47bb-bc8d-43989581b233_removalai_preview.png" alt="" class="object-contain">
+                    </div>
+                    <svg aria-hidden="true" class="pointer-events-none absolute inset-0 h-full w-full" >
+                    <rect
+                        x="1"
+                        y="1"
+                        width="calc(100% - 2px)"
+                        height="calc(100% - 2px)"
+                        rx="12"
+                        fill="none"
+                        stroke="#7fba56"
+                        stroke-width="1"
+                        stroke-dasharray="6 5"
+                        class="transition-colors duration-300 group-hover:stroke-[#659b3e]"
+                    />
+                    </svg>
+                </div>
+                <div class="group relative rounded-xl p-6 flex flex-1 flex-col items-stretch transition-transform duration-300 hover:-rotate-2 bg-[#bff0af] hover:bg-[#b6e2a7] text-main">
+                    <h2 class="text-xl font-heading">Property Investment</h2>
+                    <p class="mt-2 text-sm font-general">Property investment comes with big decisions. We help you identify opportunities, make informed choices, and manage your investments with a focus on long-term value and growth.</p>
+                    <div class="mt-12 flex h-48 items-end justify-center">
+                        <img src="/public/images/fe2dbb95-35ff-43f6-a1d4-3fa24cd92545_removalai_preview.png" alt="" class="object-contain">
+                    </div>
+                    <svg aria-hidden="true" class="pointer-events-none absolute inset-0 h-full w-full" >
+                    <rect
+                        x="1"
+                        y="1"
+                        width="calc(100% - 2px)"
+                        height="calc(100% - 2px)"
+                        rx="12"
+                        fill="none"
+                        stroke="#7fba56"
+                        stroke-width="1"
+                        stroke-dasharray="6 5"
+                        class="transition-colors duration-300 group-hover:stroke-[#659b3e]"
+                    />
+                    </svg>
+                </div>
+            </div>
+        </div>
+        <!-- services section ends -->
     </div>
+    <!-- our promise section -->
+        <div class="border border-zinc-200 my-20 mx-12 p-8 flex flex-row gap-3 bg-white rounded-2xl">
+            <div class="border border-amber-200 flex flex-col">
+                <div>
+                    <img src="" alt="">
+                    <p class="font-general">Our Promise</p>
+                </div>
+                <h2 class="font-heading">Managing property is <i class="text-main">demanding </i>, but your case doesn't have to be.</h2>
+            </div>
+            <div></div>
+        </div>
 <script type="module" src="/js/main.js"></script>
 </body>
 </html>
