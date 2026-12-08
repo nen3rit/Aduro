@@ -34,6 +34,20 @@ body {
   --color-secondary: #DCE8D8;
 }
 
+/* cursor design */
+@media (pointer: fine) {
+  html,
+  body {
+    cursor: url("/images/aduro-cursor-v2.svg") 5 3, auto;
+  }
+
+  a,
+  button,
+  [role="button"] {
+    cursor: url("/images/aduro-cursor-v2.svg") 5 3, pointer;
+  }
+}
+
 .button-dashes {
   vector-effect: non-scaling-stroke;
 }
@@ -77,11 +91,11 @@ body {
 
 /* image marquee */
 .team-marquee-left {
-  animation: team-scroll-left 20s linear infinite;
+  animation: team-scroll-left 60s linear infinite;
 }
 
 .team-marquee-right {
-  animation: team-scroll-right 20s linear infinite;
+  animation: team-scroll-right 60s linear infinite;
 }
 
 @keyframes team-scroll-left {
@@ -107,18 +121,3 @@ body {
   }
 }
 
-/*  
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="56" viewBox="0 0 48 56">
-  <path
-    d="M8 5
-       C8 2 11 1 14 3
-       L42 25
-       C46 28 44 34 39 34
-       L28 34
-       C24 34 22 36 20 40
-       L14 51
-       C12 55 7 53 7 49
-       Z"
-    fill="#527A55"
-  />
-</svg> */
