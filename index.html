@@ -1017,15 +1017,62 @@
                     </p>
                 </div>
                 <div class="flex flex-col px-10 py-20">
-                    <div class="grid">
-                        <div></div>
-                        <div></div>
-                        <div></div>
+                    <div class="grid grid-cols-2">
+                        <div class="flex flex-col">
+                            <h4 class="font-heading text-xl mb-2">Real Estate Services</h4>
+                            <a href="#" class="cursor-pointer text-sm">Property Management</a>
+                            <a href="#" class="cursor-pointer text-sm">Property Sales</a>
+                            <a href="#" class="cursor-pointer text-sm">Property Leasing</a>
+                            <a href="#" class="cursor-pointer text-sm">Property Investment</a>
+                        </div>
+                        <div class="flex flex-col">
+                            <h4 class="font-heading text-xl mb-2">Company</h4>
+                            <a href="#" class="cursor-pointer text-sm">About us</a>
+                            <a href="#" class="cursor-pointer text-sm">Why Choose Us?</a>
+                            <a href="#" class="cursor-pointer text-sm">FAQs</a>
+                            <a href="#" class="cursor-pointer text-sm">Contact Us</a>
+                            <a href="#" class="cursor-pointer text-sm">Blog</a>
+                        </div>
+                        <div class="flex flex-col my-10">
+                            <h4 class="font-heading text-xl mb-2">Policies</h4>
+                            <a href="#" class="cursor-pointer text-sm">Privacy Policy</a>
+                            <a href="#" class="cursor-pointer text-sm">Terms & Conditions</a>
+                            <a href="#" class="cursor-pointer text-sm">Cookie Policy</a>
+                            <a href="#" class="cursor-pointer text-sm">Complaints & Feedback</a>
+                        </div>
                     </div>
                     <div class="flex flex-col">
                         <h3 class="font-heading text-xl">Sign up for our newsletter</h3>
-                        <div>
+                        <div class="flex flex-row justify-between my-4">
                             <!-- input area and button -->
+                            <input
+                                id="newsletter-email"
+                                name="email"
+                                type="email"
+                                autocomplete="email"
+                                placeholder="Enter your email address"
+                                required
+                                class="min-w-0 flex-1 rounded-lg bg-secondary px-4 py-2.5 font-general text-[#17251C] outline-none transition focus:border-[#527A55] focus:ring-2 focus:ring-[#527A55]/20"
+                            >
+                            
+
+                            <a href="#" class="group relative flex w-fit justify-center items-center overflow-hidden rounded-lg bg-[#d2ddce] px-6 py-2 font-general text-sm text-[#17251C] transition-colors hover:bg-[#DCE8D8] ml-2">
+                            <span class="transition-transform duration-300 group-hover:-translate-x-1"> Join our Newsletter </span>
+                            <span aria-hidden="true" class="absolute right-3 translate-x-1 translate-y-1 opacity-0 transition-all duration-300 group-hover:translate-x-0 group-hover:translate-y-0 group-hover:opacity-100">↗</span>
+                            <svg aria-hidden="true" class="pointer-events-none absolute inset-0 h-full w-full">
+                                    <rect
+                                    x="1" y="1"
+                                    width="calc(100% - 2px)"
+                                    height="calc(100% - 2px)"
+                                    rx="6"
+                                    fill="none"
+                                    stroke="#527A55"
+                                    stroke-width="1"
+                                    stroke-dasharray="4 4"
+                                    class="button-dashes transition-colors duration-300 group-hover:stroke-[#476b49]"
+                                    />
+                            </svg>
+                        </a>
                         </div>
                     </div>
                     <p class="text-xs">
